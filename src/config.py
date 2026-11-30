@@ -4,7 +4,7 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-DATASET_PATH = Path(os.getenv("DATASET_PATH", BASE_DIR / "dataset" / "DNN-EdgeIIoT-dataset.csv"))
+DATASET_PATH = Path(os.getenv("DATASET_PATH", BASE_DIR / "dataset" / "raw" / "DNN-EdgeIIoT-dataset.csv"))
 SYNTHETIC_DATASET_PATH = BASE_DIR / "dataset" / "synthetic-edgeiiot-sample.csv"
 MODEL_DIR = BASE_DIR / "models"
 MODEL_PATH = MODEL_DIR / "global_model.pkl"          # FedAvg global model

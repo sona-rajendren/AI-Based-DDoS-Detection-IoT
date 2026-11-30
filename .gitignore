@@ -2,5 +2,11 @@ __pycache__/
 *.pyc
 .venv/
 dataset/*.csv
+dataset/raw/**
+dataset/processed/**
+!dataset/processed/.gitkeep
 !dataset/synthetic-edgeiiot-sample.csv
 .pytest_cache/
+.env
+.env.*
+!.env.example
