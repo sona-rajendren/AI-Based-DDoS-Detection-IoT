@@ -1,5 +1,7 @@
 # AI-Based DDoS Detection for IoT
 
+🚀 Live Demo: AI-Based DDoS Detection Dashboard
+
 This project explores binary DDoS detection on Edge-IIoTset traffic and compares centralized baseline classifiers with a federated learning (FedAvg) model. It includes feature extraction, dataset summaries, a local federated simulation, and a Flower client/server implementation.
 
 ## What the project does
